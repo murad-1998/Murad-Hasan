@@ -1,0 +1,6 @@
+{
+  "name": "Stream Loop Pro",
+  "description": "100% Free 24/7 RTMP Live Streaming loop app from local video files. Supports unlimited MP4 playlist looping, background streaming, connection status, bitrate, FPS, and playlist management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
